@@ -56,6 +56,22 @@ main {
   transform: translateY(-2px);
 }
 
+.watch-image {
+  background: linear-gradient(135deg, #1e1e1e, #2a2a2a);
+  border: 1px solid #2a2a2a;
+  border-radius: 6px;
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.watch-placeholder {
+  font-size: 4rem;
+  opacity: 0.4;
+}
+
 .brand {
   font-size: 0.75rem;
   letter-spacing: 0.15em;
